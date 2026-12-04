@@ -6,7 +6,7 @@ Create a program that lets a user play Rock Paper Scissors against the computer 
 
 Features:
 • Play against a computer opponent that picks randomly
-• Live score tracking across rounds
+• Live score tracking after the game ends.
 • Input validation (handles typos and invalid choices)
 • Play again option without restarting the program
 
